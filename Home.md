@@ -6,4 +6,6 @@ Bot tweets are at [\_@alfaaz\_](https://twitter.com/_alfaaz_). Tweets are of the
 
 ### Ideas for more bots
 
+-  Markov-chain stories from texts of classics
 -  Cross-language puns, for example safar and suffer
+-  ...
